@@ -1,0 +1,12 @@
+# Virtual Environment
+venv/
+
+# API Keys & Environment Variables
+.env
+
+# VS Code Settings
+.vscode/
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
